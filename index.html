@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- 设置视口，禁用用户缩放以获得类似原生应用的体验 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>节日快乐！Holiday Fun Card</title>
+    <!-- 引入 Tailwind CSS 进行快速样式开发 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* 引入 Google Fonts 中的 Fredoka 字体，这种字体风格圆润可爱，适合儿童应用 */
+      @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap');
+      
+      body {
+        font-family: 'Fredoka', sans-serif;
+        /* 禁用拉动刷新等默认滚动行为，确保全屏体验 */
+        overscroll-behavior: none;
+        /* 禁止文本选择，防止拖拽操作时意外选中文字 */
+        user-select: none;
+        -webkit-user-select: none;
+      }
+      
+      /* 隐藏滚动条以获得更干净的界面 */
+      ::-webkit-scrollbar {
+        width: 0px;
+        background: transparent;
+      }
+    </style>
+  <!-- 定义模块映射，允许直接从 CDN 导入 React 及其生态库 -->
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.561.0",
+    "framer-motion": "https://esm.sh/framer-motion@^12.23.26"
+  }
+}
+</script>
+</head>
+  <body class="bg-slate-900 overflow-hidden text-white">
+    <div id="root"></div>
+  </body>
+</html>
